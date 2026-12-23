@@ -1,0 +1,12 @@
+{
+  "title": "Skill Radar",
+  "axes": [
+    { "label": "Python",       "value": 88 },
+    { "label": "SQL",          "value": 86 },
+    { "label": "Power BI",     "value": 84 },
+    { "label": "Pandas / EDA", "value": 85 },
+    { "label": "Excel",        "value": 80 },
+    { "label": "ML / NLP",     "value": 74 },
+    { "label": "DSA / C++",    "value": 76 }
+  ]
+}

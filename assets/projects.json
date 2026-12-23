@@ -1,0 +1,20 @@
+{
+  "projects": [
+    {
+      "repo": "IndiaKart-Analytics",
+      "description": "End-to-end e-commerce analytics across 216K+ records and 8 tables. Python, SQLite validation, and a 5-page Power BI dashboard."
+    },
+    {
+      "repo": "NexaTel-Customer-Churn-Analytics",
+      "description": "Telecom churn analytics for 19,000 customers across 24 tables, uncovering an 18.45% churn rate and MRR risk drivers."
+    },
+    {
+      "repo": "sales-performance-dashboard",
+      "description": "Retail analytics with SQL window functions, Star Schema DAX measures, RFM customer segmentation, and sales forecasting."
+    },
+    {
+      "repo": "truthlens-fake-news-detector",
+      "description": "Real-time fake news detector using 10K TF-IDF features, a 6-model stacking ensemble, MySQL REST APIs, and Flask."
+    }
+  ]
+}
